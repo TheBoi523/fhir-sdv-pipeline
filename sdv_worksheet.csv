@@ -1,0 +1,12 @@
+crf_domain,crf_field,source_value,code_system,code,code_display,effective_datetime,source_system,fhir_resource_type,fhir_resource_id,source_reference,sdv_status,sdv_note,flag,flag_reason
+Demographics,Subject Name,Alex T Sample,,,,,Epic-EHR-SANDBOX,Patient,patient-0001,urn:uuid:patient-0001,Pending Verification,,False,
+Demographics,Sex,female,,,,,Epic-EHR-SANDBOX,Patient,patient-0001,urn:uuid:patient-0001,Pending Verification,,False,
+Demographics,Date of Birth,1968-04-12,,,,1968-04-12,Epic-EHR-SANDBOX,Patient,patient-0001,urn:uuid:patient-0001,Pending Verification,,False,
+Demographics,Medical Record Number,MRN-88213,http://hospital.smarthealthit.org,,MRN,,Epic-EHR-SANDBOX,Patient,patient-0001,urn:uuid:patient-0001,Pending Verification,,False,
+Visit,Encounter,Oncology follow-up visit,,,finished,2026-06-14T09:00:00Z,Epic-EHR-SANDBOX,Encounter,enc-2001,urn:uuid:enc-2001,Pending Verification,,False,
+Diagnosis,Reported Condition,"Invasive ductal carcinoma, left breast, ER+/HER2-",http://snomed.info/sct,254837009,Malignant neoplasm of breast,2025-11-03,Epic-EHR-SANDBOX,Condition,cond-3001,urn:uuid:cond-3001,Pending Verification,,False,
+Vital Signs,Systolic blood pressure,128 mmHg,http://loinc.org,8480-6,Systolic blood pressure,2026-06-14T09:05:00Z,Epic-EHR-SANDBOX,Observation,obs-4001,urn:uuid:obs-4001,Pending Verification,,False,
+Laboratory,Absolute neutrophil count,1.9 10*3/uL,http://loinc.org,26499-4,Absolute neutrophil count,2026-06-13T14:22:00Z,Epic-EHR-SANDBOX,Observation,obs-4002,urn:uuid:obs-4002,Pending Verification,,False,
+Laboratory,Prostate specific Ag,0.4 ng/mL,http://loinc.org,2857-1,Prostate specific Ag,2026-06-13T14:22:00Z,LabCorp-HL7-FEED,Observation,obs-4003,urn:uuid:obs-4003,Pending Verification,,True,Prostate specific Ag is male-specific but patient sex is female
+Concomitant Medications,Medication,Letrozole 2.5 mg PO daily,http://www.nlm.nih.gov/research/umls/rxnorm,1734919,letrozole 2.5 MG Oral Tablet,2025-11-06,Epic-EHR-SANDBOX,MedicationRequest,med-5001,urn:uuid:med-5001,Pending Verification,,False,
+Procedures,Procedure,Left partial mastectomy,http://snomed.info/sct,392021009,Lumpectomy of breast,2025-12-01,Epic-EHR-SANDBOX,Procedure,proc-6001,urn:uuid:proc-6001,Pending Verification,,False,

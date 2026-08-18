@@ -1,0 +1,235 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Source Data Verification Worksheet</title>
+<style>
+ body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:32px;color:#1a1a1a;}
+ h1{font-size:20px;margin-bottom:2px;} .sub{color:#666;font-size:13px;margin-bottom:20px;}
+ .meta{display:flex;gap:32px;margin:16px 0 24px;flex-wrap:wrap;}
+ .card{background:#f6f7f9;border:1px solid #e3e6ea;border-radius:8px;padding:12px 16px;font-size:13px;}
+ .card b{display:block;font-size:22px;margin-bottom:2px;}
+ table{border-collapse:collapse;font-size:12px;width:100%;}
+ th{background:#12263a;color:#fff;text-align:left;padding:6px 8px;position:sticky;top:0;}
+ td{padding:5px 8px;border-bottom:1px solid #eee;vertical-align:top;}
+ tr:nth-child(even){background:#fafbfc;}
+</style></head><body>
+<h1>Source Data Verification Worksheet (auto-generated)</h1>
+<div class="sub">Generated 2026-08-16 15:10 UTC &nbsp;|&nbsp; MVP — synthetic data only, no PHI</div>
+<div class="meta">
+ <div class="card"><b>11</b>data points extracted</div>
+ <div class="card"><b>7</b>eCRF domains</div>
+ <div class="card"><b>2</b>source systems</div>
+ <div class="card"><b>1</b>auto-flagged for review</div>
+</div>
+<p style="font-size:13px;color:#444;">Each row below is traceable to an EMR-resident FHIR
+resource with a terminology binding and a source pointer. The <b>sdv_status</b> column is
+owned by the monitor; nothing is marked verified automatically.</p>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>crf_domain</th>
+      <th>crf_field</th>
+      <th>source_value</th>
+      <th>code_system</th>
+      <th>code</th>
+      <th>code_display</th>
+      <th>effective_datetime</th>
+      <th>source_system</th>
+      <th>fhir_resource_type</th>
+      <th>fhir_resource_id</th>
+      <th>source_reference</th>
+      <th>sdv_status</th>
+      <th>sdv_note</th>
+      <th>flag</th>
+      <th>flag_reason</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Demographics</td>
+      <td>Subject Name</td>
+      <td>Alex T Sample</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Patient</td>
+      <td>patient-0001</td>
+      <td>urn:uuid:patient-0001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Demographics</td>
+      <td>Sex</td>
+      <td>female</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Patient</td>
+      <td>patient-0001</td>
+      <td>urn:uuid:patient-0001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Demographics</td>
+      <td>Date of Birth</td>
+      <td>1968-04-12</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1968-04-12</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Patient</td>
+      <td>patient-0001</td>
+      <td>urn:uuid:patient-0001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Demographics</td>
+      <td>Medical Record Number</td>
+      <td>MRN-88213</td>
+      <td>http://hospital.smarthealthit.org</td>
+      <td></td>
+      <td>MRN</td>
+      <td></td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Patient</td>
+      <td>patient-0001</td>
+      <td>urn:uuid:patient-0001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Visit</td>
+      <td>Encounter</td>
+      <td>Oncology follow-up visit</td>
+      <td></td>
+      <td></td>
+      <td>finished</td>
+      <td>2026-06-14T09:00:00Z</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Encounter</td>
+      <td>enc-2001</td>
+      <td>urn:uuid:enc-2001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Diagnosis</td>
+      <td>Reported Condition</td>
+      <td>Invasive ductal carcinoma, left breast, ER+/HER2-</td>
+      <td>http://snomed.info/sct</td>
+      <td>254837009</td>
+      <td>Malignant neoplasm of breast</td>
+      <td>2025-11-03</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Condition</td>
+      <td>cond-3001</td>
+      <td>urn:uuid:cond-3001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Vital Signs</td>
+      <td>Systolic blood pressure</td>
+      <td>128 mmHg</td>
+      <td>http://loinc.org</td>
+      <td>8480-6</td>
+      <td>Systolic blood pressure</td>
+      <td>2026-06-14T09:05:00Z</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Observation</td>
+      <td>obs-4001</td>
+      <td>urn:uuid:obs-4001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Laboratory</td>
+      <td>Absolute neutrophil count</td>
+      <td>1.9 10*3/uL</td>
+      <td>http://loinc.org</td>
+      <td>26499-4</td>
+      <td>Absolute neutrophil count</td>
+      <td>2026-06-13T14:22:00Z</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Observation</td>
+      <td>obs-4002</td>
+      <td>urn:uuid:obs-4002</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Laboratory</td>
+      <td>Prostate specific Ag</td>
+      <td>0.4 ng/mL</td>
+      <td>http://loinc.org</td>
+      <td>2857-1</td>
+      <td>Prostate specific Ag</td>
+      <td>2026-06-13T14:22:00Z</td>
+      <td>LabCorp-HL7-FEED</td>
+      <td>Observation</td>
+      <td>obs-4003</td>
+      <td>urn:uuid:obs-4003</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>True</td>
+      <td>Prostate specific Ag is male-specific but patient sex is female</td>
+    </tr>
+    <tr>
+      <td>Concomitant Medications</td>
+      <td>Medication</td>
+      <td>Letrozole 2.5 mg PO daily</td>
+      <td>http://www.nlm.nih.gov/research/umls/rxnorm</td>
+      <td>1734919</td>
+      <td>letrozole 2.5 MG Oral Tablet</td>
+      <td>2025-11-06</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>MedicationRequest</td>
+      <td>med-5001</td>
+      <td>urn:uuid:med-5001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Procedures</td>
+      <td>Procedure</td>
+      <td>Left partial mastectomy</td>
+      <td>http://snomed.info/sct</td>
+      <td>392021009</td>
+      <td>Lumpectomy of breast</td>
+      <td>2025-12-01</td>
+      <td>Epic-EHR-SANDBOX</td>
+      <td>Procedure</td>
+      <td>proc-6001</td>
+      <td>urn:uuid:proc-6001</td>
+      <td>Pending Verification</td>
+      <td></td>
+      <td>False</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+</body></html>

@@ -1,0 +1,129 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:patient-0001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "identifier": [
+          { "system": "http://hospital.smarthealthit.org", "value": "MRN-88213" }
+        ],
+        "name": [ { "family": "Sample", "given": ["Alex", "T"] } ],
+        "gender": "female",
+        "birthDate": "1968-04-12"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:enc-2001",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-2001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "status": "finished",
+        "class": { "code": "AMB", "display": "ambulatory" },
+        "type": [ { "text": "Oncology follow-up visit" } ],
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "period": { "start": "2026-06-14T09:00:00Z", "end": "2026-06-14T09:40:00Z" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cond-3001",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-3001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "clinicalStatus": { "coding": [ { "code": "active" } ] },
+        "verificationStatus": { "coding": [ { "code": "confirmed" } ] },
+        "code": {
+          "coding": [ { "system": "http://snomed.info/sct", "code": "254837009", "display": "Malignant neoplasm of breast" } ],
+          "text": "Invasive ductal carcinoma, left breast, ER+/HER2-"
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "onsetDateTime": "2025-11-03",
+        "recordedDate": "2025-11-05"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-4001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-4001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "status": "final",
+        "category": [ { "coding": [ { "code": "vital-signs" } ] } ],
+        "code": {
+          "coding": [ { "system": "http://loinc.org", "code": "8480-6", "display": "Systolic blood pressure" } ]
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "effectiveDateTime": "2026-06-14T09:05:00Z",
+        "valueQuantity": { "value": 128, "unit": "mmHg", "system": "http://unitsofmeasure.org", "code": "mm[Hg]" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-4002",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-4002",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "status": "final",
+        "category": [ { "coding": [ { "code": "laboratory" } ] } ],
+        "code": {
+          "coding": [ { "system": "http://loinc.org", "code": "26499-4", "display": "Absolute neutrophil count" } ]
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "effectiveDateTime": "2026-06-13T14:22:00Z",
+        "valueQuantity": { "value": 1.9, "unit": "10*3/uL", "system": "http://unitsofmeasure.org", "code": "10*3/uL" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-4003",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-4003",
+        "meta": { "source": "LabCorp-HL7-FEED" },
+        "status": "final",
+        "category": [ { "coding": [ { "code": "laboratory" } ] } ],
+        "code": {
+          "coding": [ { "system": "http://loinc.org", "code": "2857-1", "display": "Prostate specific Ag" } ]
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "effectiveDateTime": "2026-06-13T14:22:00Z",
+        "valueQuantity": { "value": 0.4, "unit": "ng/mL", "system": "http://unitsofmeasure.org", "code": "ng/mL" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:med-5001",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-5001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [ { "system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "1734919", "display": "letrozole 2.5 MG Oral Tablet" } ],
+          "text": "Letrozole 2.5 mg PO daily"
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "authoredOn": "2025-11-06"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:proc-6001",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-6001",
+        "meta": { "source": "Epic-EHR-SANDBOX" },
+        "status": "completed",
+        "code": {
+          "coding": [ { "system": "http://snomed.info/sct", "code": "392021009", "display": "Lumpectomy of breast" } ],
+          "text": "Left partial mastectomy"
+        },
+        "subject": { "reference": "urn:uuid:patient-0001" },
+        "performedDateTime": "2025-12-01"
+      }
+    }
+  ]
+}
